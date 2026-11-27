@@ -1,3 +1,11 @@
+# 💼 Django Job Portal
+
+🌐 **Live Website:** https://django-job-portal-zlzq.onrender.com/
+
+💻 **GitHub Repository:** https://github.com/RohanPrajapati84/Django-Job-Portal
+
+A Job Portal Web Application built using Python and Django.
+
 # JobPortal – Django Job Management Platform
 
 A web-based Job Portal developed using Python and Django where users can explore job opportunities, post jobs, and apply for jobs.
